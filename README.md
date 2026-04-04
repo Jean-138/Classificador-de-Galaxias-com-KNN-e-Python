@@ -1,76 +1,45 @@
-# Classificador de Galáxias com KNN e Python 
+Galaxy Image Classifier with KNN in Python
 
-Este é um projeto de classificação de imagens de galáxias usando aprendizado de máquina com o algoritmo **K-Nearest Neighbors (KNN)**.  
-Utilizei o conjunto de dados **Galaxy10** para treinar um modelo que identifica o tipo da galáxia a partir da imagem.
+This is a galaxy image classification project using machine learning with the K-Nearest Neighbors (KNN) algorithm. The project uses the Galaxy10 dataset to train a model that can identify the type of galaxy from its image.
 
-O foco foi aprender machine learning de forma prática, exibindo imagens reais e mostrando se o modelo acertou ou errou a previsão.
+The goal of this project was to learn practical machine learning by visualizing real galaxy images and checking whether the model's predictions are correct.
 
----
+Technologies Used
+Python 3
+Libraries:
+numpy
+matplotlib
+seaborn
+scikit-learn
+h5py
+astroNN
+How to Run the Project
+Clone the repository
+git clone https://github.com/Jean-138/NOME-DO-REPOSITORIO.git
+Install dependencies
+pip install -r requirements.txt
+Download the Galaxy10 dataset
 
-## Tecnologias utilizadas
+The dataset can be automatically downloaded using the astroNN library. Run the following Python code to download the galaxy10.h5 file:
 
-- **Python 3**
-- **Bibliotecas:**
-  - numpy
-  - matplotlib
-  - seaborn
-  - scikit-learn
-  - h5py
-  - astroNN
+from astroNN.datasets import galaxy10
+galaxy10.load_data()
 
----
+This will save the dataset in the local astroNN cache. More details are available in the official Galaxy10 documentation.
 
-## Como rodar o projeto
+Run the project
+python main.py
+Example Output
 
-1. **Clone o repositório**
-   ```bash
-   git clone https://github.com/Jean-138/NOME-DO-REPOSITORIO.git
-   ```
+The project generates a confusion matrix to evaluate the model's performance.
 
-2. **Instale as dependências**
-   ```bash
-   pip install -r requirements.txt
-   ```
+It also displays real galaxy images with the true galaxy type and the predicted type by the model.
 
-3. **Baixe o dataset Galaxy10**
+What I Learned
+How to use KNN for image classification
+How to handle .h5 file formats
+How to visualize images with matplotlib
+How to generate and interpret a confusion matrix
+License
 
-   O dataset pode ser baixado automaticamente usando a biblioteca `astroNN`.  
-   Execute o seguinte código Python para baixar o arquivo `galaxy10.h5`:
-
-   ```python
-   from astroNN.datasets import galaxy10
-   galaxy10.load_data()
-   ```
-
-   Isso salvará o arquivo no cache local do `astroNN`.  
-   Mais detalhes estão disponíveis na [documentação oficial do Galaxy10](https://astronn.readthedocs.io/en/latest/galaxy10.html).
-
-4. **Execute o projeto**
-   ```bash
-   python main.py
-   ```
-
----
-
-## Exemplo de saída
-
-O projeto gera uma matriz de confusão para avaliar o desempenho do modelo.
-
-Além disso, exibe imagens reais das galáxias com o tipo verdadeiro e o tipo previsto pelo modelo.
-
----
-
-## O que aprendi
-
-- Como usar KNN para classificação de imagens  
-- Como lidar com dados em formato `.h5`  
-- Como visualizar imagens com matplotlib  
-- Como gerar e interpretar uma matriz de confusão  
-
----
-
-##  Licença 
-
-
-
-Este projeto está licenciado sob a licença MIT.
+This project is licensed under the MIT License.
